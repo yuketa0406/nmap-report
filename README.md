@@ -19,24 +19,24 @@ The practical was conducted in a virtual lab environment using VMware. Both Kali
 3. Scans Performed:
 Three Nmap scans were performed to identify the open ports, detect service versions, and gather additional information about the target system.
 
-  TCP SYN Scan (-sS)
-  Command:
-  sudo nmap -sS <target-IP>
-  The TCP SYN scan is used to identify open TCP ports without completing the full TCP three-way handshake. Nmap sends a SYN packet to the target and analyses its response to determine the port's state. This helps identify open ports without establishing a complete TCP connection.
-  
-  Service Version Detection (-sV)
-  Command:
-  nmap -sV <target-IP>
-  This scan is used to identify the services running on open ports and determine their software versions. It helps understand which applications are running on the target system and identify potentially outdated software that may require security updates.
-  
-  Aggressive Scan (-A)
-  Command:
-  nmap -A <target-IP>
-  The aggressive scan gathers additional information about the target system. It includes operating system detection, service version detection, default script scanning, and traceroute. This provides a more detailed overview of the target system and its running services.
-  
-  Saving Scan Results:
-  The scan results were saved in text files using the -oN option, which stores the output in normal, human-readable format.
-  nmap -sS -oN syn_scan.txt <target-IP>
+    TCP SYN Scan (-sS)
+    Command:
+    sudo nmap -sS <target-IP>
+    The TCP SYN scan is used to identify open TCP ports without completing the full TCP three-way handshake. Nmap sends a SYN packet to the target and analyses its response to determine the port's state. This helps identify open ports without establishing a complete TCP connection.
+    
+    Service Version Detection (-sV)
+    Command:
+    nmap -sV <target-IP>
+    This scan is used to identify the services running on open ports and determine their software versions. It helps understand which applications are running on the target system and identify potentially outdated software that may require security updates.
+    
+    Aggressive Scan (-A)
+    Command:
+    nmap -A <target-IP>
+    The aggressive scan gathers additional information about the target system. It includes operating system detection, service version detection, default script scanning, and traceroute. This provides a more detailed overview of the target system and its running services.
+    
+    Saving Scan Results:
+    The scan results were saved in text files using the -oN option, which stores the output in normal, human-readable format.
+    nmap -sS -oN syn_scan.txt <target-IP>
 
 4. Port Analysis and Security Findings:
 
